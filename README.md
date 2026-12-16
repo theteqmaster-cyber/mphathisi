@@ -1,74 +1,25 @@
-# Portfolio site — Mphatic Teqmaster Cyber
+<p align="center">
+  <img src="banner.png" alt="MPHATHISI PORTAL (GEN-1) Concept Banner" width="100%">
+</p>
 
-A professional, simple, and clean portfolio website for **Sir Mphatic** (aka **Teqmaster Cyber** / **Hydramnt**). Heavy frontend, static multi-page site built with HTML, CSS, and React (CDN).
+# MPHATHISI PORTAL (GEN-1): Early Personal Portfolio & Engineering Showcase
 
-## Goal
+## What is MPHATHISI PORTAL (GEN-1)?
+Mphathisi is the foundational Gen-1 personal portfolio and engineering showcase—marking the very first GitHub repository that kicked off the 2026 SilverFox build wave.
 
-Produce a website that shows everything about Mphatic: who you are, what you offer, your skills, projects, and how to get in touch — with a polished, modern look and multi-page structure.
+## Why it Exists
+Every major year of building starts with claiming your corner of the web and putting your craft on display.
 
-## Tech stack
+This repository captures the clean personal-brand foundation that launched dozens of subsequent apps and platforms across 2026.
 
-- **HTML** — Semantic markup, multi-page structure
-- **CSS** — One shared `styles.css`: dark gradient, glow blobs, cards, buttons, responsive breakpoints, reduced-motion support
-- **React (CDN)** — Used only on the homepage (`index.html` + `app.js`) for sticky nav, mouse-reactive hero, and section previews
+---
 
-No build step: open `index.html` in a browser or serve the folder with any static server.
+## 🚀 What Has Been Built
 
-## Run locally
+- **Personal Developer Showcase**: Clean web profile presenting skills, engineering philosophy, and flagship project links.
+- **2026 Origin Milestone**: First committed codebase of the 2026 season, iterated across 17 commits.
+- **Modern Responsive Foundation**: Lightweight HTML/CSS/JS craft setting the visual tone for later studio sites.
 
-1. Clone or download this repo.
-2. **Option A — open in browser:**  
-   Open `index.html` in your browser. For full behavior (no `file://` CORS issues with React), use a local server.
-3. **Option B — local server (recommended):**
-   ```bash
-   # Python 3
-   python3 -m http.server 8000
+---
 
-   # or Node (npx)
-   npx serve .
-   ```
-   Then visit `http://localhost:8000` (or the port shown).
-
-## File structure
-
-```
-├── index.html          # Homepage (React app: hero, preview sections, footer)
-├── app.js              # React SPA for homepage (sticky nav, mouse-reactive hero, CTAs)
-├── styles.css          # Global styles (dark theme, layout, cards, responsive)
-├── about.html          # About page
-├── services.html       # Services page
-├── skills.html         # Skills page
-├── projects.html       # Projects page
-├── contact.html        # Contact page
-├── hydra-space.html    # Hydra Space — extra page linked from hero
-└── README.md           # This file
-```
-
-## Multi-page structure
-
-- **Homepage** (`index.html`): React-driven landing with sticky nav, hero (mouse tilt + spotlight), short previews for About / Services / Skills / Projects, contact CTA, and footer. Nav and hero buttons link to the separate pages.
-- **Content pages** (`about.html`, `services.html`, `skills.html`, `projects.html`, `contact.html`): Static HTML with the same header, footer, and `styles.css`. Each has a page header and content area.
-- **Hydra Space** (`hydra-space.html`): Linked from the hero (“Hydra Space” button). Same layout; use it for a blog, links, or any extra hub.
-
-## Editing content (comment-based workflow)
-
-Each content page includes **inline HTML comments** (`<!-- EDIT: ... -->`) so you can find where to add or change data:
-
-- **about.html** — Intro and “Details” section (paragraphs, lists).
-- **services.html** — Service cards; duplicate one card block to add a new service.
-- **skills.html** — Skill items (card blocks); copy one `<li class="card">` to add a skill.
-- **projects.html** — Project cards; duplicate a card and set title, description, and optional link.
-- **contact.html** — Contact details (email, social/GitHub links).
-- **hydra-space.html** — Whatever you want Hydra Space to be (text, cards, links).
-
-Search for `EDIT` in any of these files to jump to the editable spots.
-
-## Features (from spec)
-
-- Sticky navigation with links to About, Services, Skills, Projects, Contact
-- Hero with **mouse-reactive** tilt and spotlight on the “Sir Mphatic — Teqmaster Cyber” card; resets on mouse leave
-- **Animated gradient shimmer** on the hero name/title
-- **Dark gradient** background and **animated glow blobs** (no plain white)
-- **Reduced-motion**: respects `prefers-reduced-motion` (animations/transitions disabled for that preference)
-- Responsive layout and mobile breakpoints
-- Shared visual system across all pages (cards, buttons, section bands)
+*Mphathisi — Where the 2026 Journey Began.*
