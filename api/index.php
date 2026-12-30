@@ -48,10 +48,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
     "url": "https://mphathisi.com",
     "email": ["mailto:dev@mphathisi.com", "mailto:theteqmaster@gmail.com"],
     "worksFor": { "@type": "Organization", "name": "M.P.A.S / iDevMight29K", "url": "https://idevmight29k.vercel.app" },
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "National University of Science and Technology (NUST) — Department of Computer Science", "sameAs": "https://www.nust.ac.zw" },
+    "memberOf": { "@type": "Organization", "name": "NUST Software Development Club" },
     "sameAs": [
       "https://mphathisi.com",
+      "https://www.mphathisi.com",
       "https://cv.mphathisi.com",
       "https://github.com/theteqmaster-cyber",
+      "https://www.linkedin.com/in/mphathisi-ndlovu-205399371",
+      "https://zw.linkedin.com/in/mphathisi-ndlovu-205399371",
       "https://idevmight29k.vercel.app",
       "https://idevmight29kblog.vercel.app",
       "https://mphathisim.vercel.app",
@@ -168,8 +173,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
             <a href="/assets/Mphathisi_Ndlovu_Professional_Bio.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
               <i class="fa-solid fa-file-lines"></i> Professional Bio (PDF)
             </a>
-            <a href="https://github.com/theteqmaster-cyber" target="_blank" rel="noopener" class="btn btn-secondary">
+            <a href="https://github.com/theteqmaster-cyber" target="_blank" rel="me noopener" class="btn btn-secondary">
               <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/mphathisi-ndlovu-205399371" target="_blank" rel="me noopener" class="btn btn-secondary">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
             </a>
           </div>
         </div>
@@ -479,7 +487,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
           <div class="edu-card">
             <span class="edu-date">2024 – Present</span>
             <h3 class="edu-title">BSc (Hons) in Computer Science — Part 2.2</h3>
-            <p class="edu-sub">National University of Science and Technology (NUST), Bulawayo, Zimbabwe</p>
+            <p class="edu-sub">National University of Science and Technology (NUST), Bulawayo, Zimbabwe · Member, NUST Software Development Club · Team Lead at iDevMight29K (M.P.A.S)</p>
           </div>
 
           <div class="edu-card">
@@ -644,7 +652,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
               <i class="fa-brands fa-github"></i>
               <div>
                 <span class="direct-label">GitHub</span>
-                <a href="https://github.com/theteqmaster-cyber" target="_blank" rel="noopener">github.com/theteqmaster-cyber</a>
+                <a href="https://github.com/theteqmaster-cyber" target="_blank" rel="me noopener">github.com/theteqmaster-cyber</a>
+              </div>
+            </div>
+            <div class="direct-contact-item">
+              <i class="fa-brands fa-linkedin"></i>
+              <div>
+                <span class="direct-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/mphathisi-ndlovu-205399371" target="_blank" rel="me noopener">linkedin.com/in/mphathisi-ndlovu</a>
               </div>
             </div>
             <div class="direct-contact-item">
