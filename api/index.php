@@ -35,7 +35,32 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mphathisi Ndlovu | Full-Stack Software Engineer — CV</title>
-  <meta name="description" content="Interactive CV of Mphathisi Ndlovu — Full-Stack Software Engineer building web apps, Flutter mobile apps, and privacy-first offline systems in Bulawayo, Zimbabwe.">
+  <meta name="description" content="Interactive CV of Mphathisi Ndlovu (Mphatic / Teqmaster) — Computer Science Systems Architect at NUST Zimbabwe, M.P.A.S & Team Lead at iDevMight29K.">
+  <link rel="canonical" href="https://cv.mphathisi.com">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://mphathisi.com/#person",
+    "name": "Mphathisi Ndlovu",
+    "alternateName": ["Mphatic", "Teqmaster", "theteqmaster-cyber", "teqmaster27"],
+    "jobTitle": "Computer Science Student & Full-Stack Systems Architect",
+    "url": "https://mphathisi.com",
+    "email": ["mailto:dev@mphathisi.com", "mailto:theteqmaster@gmail.com"],
+    "worksFor": { "@type": "Organization", "name": "M.P.A.S / iDevMight29K", "url": "https://idevmight29k.vercel.app" },
+    "sameAs": [
+      "https://mphathisi.com",
+      "https://cv.mphathisi.com",
+      "https://github.com/theteqmaster-cyber",
+      "https://idevmight29k.vercel.app",
+      "https://idevmight29kblog.vercel.app",
+      "https://mphathisim.vercel.app",
+      "https://www.tiktok.com/@teqmaster27",
+      "https://www.instagram.com/teqmaster27",
+      "https://www.facebook.com/teqmaster27"
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -577,7 +602,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
                 </div>
                 <div class="form-field-group">
                   <label class="form-field-label" for="c_email">Your Email</label>
-                  <input type="email" class="form-field-input" id="c_email" required placeholder="you@example.com">
+                  <input type="email" class="form-field-input" id="c_email" required placeholder="name@company.com">
                 </div>
               </div>
               <div class="form-field-group">
@@ -604,15 +629,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
             <div class="direct-contact-item">
               <i class="fa-solid fa-at"></i>
               <div>
-                <span class="direct-label">Direct Email</span>
-                <a href="mailto:ndlovumphathisi23@gmail.com">ndlovumphathisi23@gmail.com</a>
+                <span class="direct-label">Teqmaster / Engineering Email</span>
+                <a href="mailto:theteqmaster@gmail.com">theteqmaster@gmail.com</a>
               </div>
             </div>
             <div class="direct-contact-item">
               <i class="fa-solid fa-phone"></i>
               <div>
                 <span class="direct-label">Phone / WhatsApp</span>
-                <span>+263 787 146 103</span>
+                <a href="https://wa.me/263787146103" target="_blank" rel="noopener">+263 787 146 103</a>
               </div>
             </div>
             <div class="direct-contact-item">
@@ -620,6 +645,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
               <div>
                 <span class="direct-label">GitHub</span>
                 <a href="https://github.com/theteqmaster-cyber" target="_blank" rel="noopener">github.com/theteqmaster-cyber</a>
+              </div>
+            </div>
+            <div class="direct-contact-item">
+              <i class="fa-solid fa-globe"></i>
+              <div>
+                <span class="direct-label">M.P.A.S / iDevMight29K Lab &amp; Blog</span>
+                <a href="https://idevmight29k.vercel.app" target="_blank" rel="noopener">idevmight29k.vercel.app</a> &middot; <a href="https://idevmight29kblog.vercel.app" target="_blank" rel="noopener">Blog</a>
               </div>
             </div>
           </div>
